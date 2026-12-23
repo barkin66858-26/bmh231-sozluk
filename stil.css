@@ -1,0 +1,185 @@
+:root {
+    --arkaplan: #f4f6f9;
+    --kart-arkaplan: #ffffff;
+    --yazi-rengi: #1e293b;
+    --ikincil-yazi: #475569;
+    --vurgu-rengi: #2563eb;
+    --vurgu-yazi: #ffffff;
+    --kenarlik: #e2e8f0;
+    --rozet-arkaplan: #dbeafe;
+    --rozet-yazi: #1e40af;
+}
+
+body.koyu-tema {
+    --arkaplan: #0f172a;
+    --kart-arkaplan: #1e293b;
+    --yazi-rengi: #f1f5f9;
+    --ikincil-yazi: #cbd5e1;
+    --vurgu-rengi: #3b82f6;
+    --vurgu-yazi: #ffffff;
+    --kenarlik: #334155;
+    --rozet-arkaplan: #1e3a8a;
+    --rozet-yazi: #bfdbfe;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--arkaplan);
+    color: var(--yazi-rengi);
+    line-height: 1.6;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    padding: 1rem;
+}
+
+.ust-bilgi, .kontroller, main, .alt-bilgi {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.ust-bilgi {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--kenarlik);
+}
+
+.ust-satir {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.ust-bilgi p {
+    color: var(--ikincil-yazi);
+    margin-top: 0.25rem;
+}
+
+#tema-dugmesi {
+    background-color: var(--kart-arkaplan);
+    color: var(--yazi-rengi);
+    border: 1px solid var(--kenarlik);
+    padding: 0.5rem 0.9rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.gizli-etiket {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+}
+
+.arama-alani {
+    margin-bottom: 1rem;
+}
+
+#arama-kutusu {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    border: 1px solid var(--kenarlik);
+    border-radius: 8px;
+    background-color: var(--kart-arkaplan);
+    color: var(--yazi-rengi);
+}
+
+.hafta-dugmeleri {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.hafta-dugmeleri button {
+    padding: 0.45rem 0.85rem;
+    border: 1px solid var(--kenarlik);
+    background-color: var(--kart-arkaplan);
+    color: var(--yazi-rengi);
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.hafta-dugmeleri button.secili {
+    background-color: var(--vurgu-rengi);
+    color: var(--vurgu-yazi);
+    border-color: var(--vurgu-rengi);
+}
+
+.durum-bilgisi {
+    color: var(--ikincil-yazi);
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+}
+
+.kart-izgara {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+}
+
+.kart {
+    background-color: var(--kart-arkaplan);
+    border: 1px solid var(--kenarlik);
+    border-radius: 8px;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.kart-ust {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+.kart h2 {
+    font-size: 1.15rem;
+    color: var(--yazi-rengi);
+}
+
+.hafta-rozeti {
+    background-color: var(--rozet-arkaplan);
+    color: var(--rozet-yazi);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+.kart p {
+    color: var(--ikincil-yazi);
+    font-size: 0.95rem;
+}
+
+.kart .ornek {
+    font-family: monospace;
+    background-color: var(--arkaplan);
+    padding: 0.4rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    margin-top: auto;
+    color: var(--yazi-rengi);
+}
+
+.alt-bilgi {
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--kenarlik);
+    text-align: center;
+    color: var(--ikincil-yazi);
+    font-size: 0.85rem;
+}

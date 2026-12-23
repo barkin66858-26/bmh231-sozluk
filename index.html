@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMH231 Kavram Sözlüğü</title>
+    <link rel="stylesheet" href="stil.css">
+    <script src="betik.js" defer></script>
+</head>
+<body>
+    <header class="ust-bilgi">
+        <div class="ust-satir">
+            <h1>BMH231 Kavram Sözlüğü</h1>
+            <button id="tema-dugmesi" type="button" aria-label="Temayı değiştir">🌙 Koyu Tema</button>
+        </div>
+        <p>Web Programlama dersi boyunca işlenen temel kavramlar</p>
+    </header>
+
+    <section class="kontroller" aria-label="Arama ve filtreleme araçları">
+        <div class="arama-alani">
+            <label for="arama-kutusu" class="gizli-etiket">Kavram ara</label>
+            <input type="search" id="arama-kutusu" placeholder="Terim veya tanım içinde ara...">
+        </div>
+
+        <nav class="hafta-dugmeleri" id="hafta-dugmeleri" aria-label="Hafta süzgeci">
+            <button type="button" data-hafta="hepsi" class="secili">Tümü</button>
+            <button type="button" data-hafta="3">Hafta 3</button>
+            <button type="button" data-hafta="4">Hafta 4</button>
+            <button type="button" data-hafta="5">Hafta 5</button>
+            <button type="button" data-hafta="6">Hafta 6</button>
+            <button type="button" data-hafta="7">Hafta 7</button>
+            <button type="button" data-hafta="8">Hafta 8</button>
+            <button type="button" data-hafta="9">Hafta 9</button>
+            <button type="button" data-hafta="10">Hafta 10</button>
+            <button type="button" data-hafta="11">Hafta 11</button>
+            <button type="button" data-hafta="12">Hafta 12</button>
+        </nav>
+
+        <p id="sonuc-sayisi" class="durum-bilgisi" aria-live="polite"></p>
+    </section>
+
+    <main>
+        <p id="durum-iletisi" class="durum-iletisi"></p>
+        <div id="kart-kapsayici" class="kart-izgara"></div>
+    </main>
+
+    <footer class="alt-bilgi">
+        <p>BMH231 Web Programlama - 2026-2027 Güz Dönemi</p>
+    </footer>
+</body>
+</html>
