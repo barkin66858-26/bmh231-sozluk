@@ -8,6 +8,13 @@ const aramaKutusu = document.getElementById("arama-kutusu");
 const haftaDugmeleri = document.querySelectorAll("#hafta-dugmeleri button");
 const temaDugmesi = document.getElementById("tema-dugmesi");
 
+// Kayıtlı temayı sayfa açılır açılmaz uygula
+const kayitliTema = localStorage.getItem("tema");
+if (kayitliTema === "koyu") {
+    document.body.classList.add("koyu-tema");
+    temaDugmesi.textContent = "☀️ Açık Tema";
+}
+
 // 1. Veriyi JSON dosyasından çekme
 async function kavramlariYukle() {
     durumIletisi.textContent = "Kavramlar yükleniyor...";
@@ -106,10 +113,11 @@ haftaDugmeleri.forEach((dugme) => {
     });
 });
 
-// Ek Özellik (A): Açık/Koyu Tema Düğmesi
+// Ek Özellik (A): Açık/Koyu Tema Düğmesi + localStorage kaydı
 temaDugmesi.addEventListener("click", () => {
     const koyuMu = document.body.classList.toggle("koyu-tema");
     temaDugmesi.textContent = koyuMu ? "☀️ Açık Tema" : "🌙 Koyu Tema";
+    localStorage.setItem("tema", koyuMu ? "koyu" : "acik");
 });
 
 // Başlangıçta verileri yükle
