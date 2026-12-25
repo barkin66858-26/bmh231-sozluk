@@ -17,3 +17,5 @@ https://barkin66858-26.github.io/bmh231-sozluk/
 - JavaScript (ES6+, Fetch API, DOM API, localStorage)
 - JSON
 - GitHub Pages
+## Ek Özellik
+- `localStorage` ile kalıcı koyu/açık tema desteği eklendi.
